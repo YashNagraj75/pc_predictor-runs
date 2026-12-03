@@ -1,0 +1,12 @@
+12-03 11:47 synced to f9a12a7; latent_rn start
+12-03 12:13 [latent_rn] gpu gate resnet d20 rc=0
+12-03 12:31 [latent_rn] gpu gate resnet d12 rc=0
+12-03 12:32 [latent_rn] test_latent_vit rc=0
+12-03 12:34 [latent_rn] test_gradloc rc=0
+12-03 13:34 [latent_rn] latent_vit resnet rc=0
+OUTPUT CHECKS PASS
+12-03 13:34 [latent_rn] output checks rc=0
+12-03 14:01 [latent_rn] gradloc rc=0
+12-03 14:01 job_latent_rn rc=0
+12-03 14:01 packed latent_rn_results.tar.gz
+12-03 14:01 DONE rc=0
