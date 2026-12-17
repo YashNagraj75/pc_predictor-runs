@@ -4,3 +4,5 @@
 12-17 06:24 [tier4-bpfirst] baseline rc=0
 12-17 07:08 [tier4-bpfirst] train bp s0 rc=0 RESULT {"linear_t": 0.723, "linear_c": 0.7235, "cka_v0": 0.9922980583447056}
 12-17 07:51 [tier4-bpfirst] train ctrl s0 rc=0 RESULT {"linear_t": 0.7196, "linear_c": 0.7196, "cka_v0": 0.9992671124704098}
+12-17 08:38 [tier4] PC joint gate: amended rule (user 2026-12-17, tier4_gate_deviation.md); job relaunched at 45a476c
+12-17 08:38 [tier4] start at 45a476c on instance-apw75jjg; NVIDIA RTX A6000; dirty: 0

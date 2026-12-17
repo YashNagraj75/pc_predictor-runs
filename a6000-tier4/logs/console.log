@@ -4,3 +4,4 @@
 12-17 05:41 [tier4] gpu gate rc=0
 12-17 05:45 [tier4] joint gate rc=1
 JOB EXIT 0
+12-17 08:38 [tier4] start at 45a476c on instance-apw75jjg; NVIDIA RTX A6000; dirty: 0
