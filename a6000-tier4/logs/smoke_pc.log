@@ -1,0 +1,12 @@
+E1217 09:04:10.248849   62277 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E1217 09:11:19.045906   62280 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_enc_credit for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1217 09:11:21.602118   62208 slow_operation_alarm.cc:140] The operation took 2m2.556323908s
+
+********************************
+[Compiling module jit_enc_credit for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+{"step": 1, "loss": 0.10191112011671066, "ema": 0.9959999918937683, "feat_std": 0.5013953447341919, "eff_rank": 40.257423400878906, "cka_tenc_v0": 0.9999999881770654, "disp_enc": 0.0, "disp_tenc": 2.2802765394490398e-05, "gain_med": 115304.828125, "gain_max": 1162488.625, "rho_used_med": 39078.1640625, "ctx_cos_bp": 0.9841693639755249, "enc_cos_bp": 0.9993456602096558, "enc_ratio_bp": 1.0875835418701172, "sec": 441, "peak_gib": 4.19}
+{"step": 6, "loss": 0.06891308724880219, "ema": 0.9960102438926697, "feat_std": 0.501345157623291, "eff_rank": 40.252315521240234, "cka_tenc_v0": 0.9999995830091486, "disp_enc": 4.221723692028226e-05, "disp_tenc": 0.00013528673811360895, "gain_med": 138698.21875, "gain_max": 2445576.0, "rho_used_med": 30664.140625, "ctx_cos_bp": 0.9811283946037292, "enc_cos_bp": 0.9993806481361389, "enc_ratio_bp": 1.0911785364151, "sec": 496, "peak_gib": 4.25}
