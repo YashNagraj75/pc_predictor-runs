@@ -2,3 +2,4 @@
 12-17 05:41 [tier4] gpu gate rc=0
 12-17 05:45 [tier4] joint gate rc=1
 12-17 06:24 [tier4-bpfirst] baseline rc=0
+12-17 07:08 [tier4-bpfirst] train bp s0 rc=0 RESULT {"linear_t": 0.723, "linear_c": 0.7235, "cka_v0": 0.9922980583447056}
