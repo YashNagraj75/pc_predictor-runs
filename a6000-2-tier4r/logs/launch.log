@@ -6,3 +6,7 @@ data_batch_5: OK
 test_batch: OK
 12-17 13:37 [tier4r] start at afbc7ef on instance-5yziflq2; NVIDIA RTX A6000; dirty: 0
 12-17_13:37 [stageA/gpugate10] start at afbc7ef, 610 min budget
+12-17_14:13 [stageA/gpugate10] gpu gate rc=0
+12-17 14:13 [tier4r] gpu gate rc=0
+12-17 14:17 [tier4r] joint gate rc=1 (BP must pass; PC under the recorded deviation)
+joint gate (BP exact, PC sane) PASS {'bp_enc': (1.59e-06, 1.0), 'bp_pred': (1.49e-06, 1.0), 'ref_enc': (1.56e-06, 1.0), 'ref_pred': (1.49e-06, 1.0), 'pc_enc': (0.0103, 0.9999494), 'pc_pred': (0.0891, 0.9960658)}
