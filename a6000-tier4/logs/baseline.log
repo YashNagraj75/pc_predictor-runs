@@ -1,1 +1,5 @@
 E1217 06:08:57.608995   14210 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+GATE trained {"knn": 0.671, "knn_centred": 0.6691, "linear": 0.7215, "eff_rank": 42.512229919433594, "min_over_median_std": 0.5961434841156006, "finite": true}
+GATE random_init_0 {"knn": 0.3036, "knn_centred": 0.287, "linear": 0.347, "eff_rank": 2.538285970687866, "min_over_median_std": 0.21417397260665894, "finite": true}
+GATE random_init_1 {"knn": 0.3004, "knn_centred": 0.2928, "linear": 0.3515, "eff_rank": 2.4859936237335205, "min_over_median_std": 0.22093850374221802, "finite": true}
+GATE random_init_2 {"knn": 0.2987, "knn_centred": 0.2927, "linear": 0.359, "eff_rank": 2.619978904724121, "min_over_median_std": 0.24963267147541046, "finite": true}

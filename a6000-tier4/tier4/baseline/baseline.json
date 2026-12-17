@@ -1,0 +1,62 @@
+{
+ "gate_v0": {
+  "n_train": 50000,
+  "n_test": 10000,
+  "trained": {
+   "knn": 0.671,
+   "knn_centred": 0.6691,
+   "linear": 0.7215,
+   "eff_rank": 42.512229919433594,
+   "min_over_median_std": 0.5961434841156006,
+   "finite": true
+  },
+  "random_init_0": {
+   "knn": 0.3036,
+   "knn_centred": 0.287,
+   "linear": 0.347,
+   "eff_rank": 2.538285970687866,
+   "min_over_median_std": 0.21417397260665894,
+   "finite": true
+  },
+  "random_init_1": {
+   "knn": 0.3004,
+   "knn_centred": 0.2928,
+   "linear": 0.3515,
+   "eff_rank": 2.4859936237335205,
+   "min_over_median_std": 0.22093850374221802,
+   "finite": true
+  },
+  "random_init_2": {
+   "knn": 0.2987,
+   "knn_centred": 0.2927,
+   "linear": 0.359,
+   "eff_rank": 2.619978904724121,
+   "min_over_median_std": 0.24963267147541046,
+   "finite": true
+  },
+  "raw_pixels": {
+   "knn": 0.429,
+   "knn_centred": 0.4317,
+   "linear": 0.3991
+  },
+  "bar_knn_centred": 0.48169999999999996,
+  "bar_linear": 0.55,
+  "pass": true
+ },
+ "probe_context_v0": {
+  "knn": 0.6719,
+  "knn_centred": 0.6718,
+  "linear": 0.7196,
+  "eff_rank": 42.229339599609375,
+  "min_over_median_std": 0.5957521796226501,
+  "finite": true
+ },
+ "probe_target_v0": {
+  "knn": 0.671,
+  "knn_centred": 0.6691,
+  "linear": 0.7215,
+  "eff_rank": 42.512229919433594,
+  "min_over_median_std": 0.5961434841156006,
+  "finite": true
+ }
+}
