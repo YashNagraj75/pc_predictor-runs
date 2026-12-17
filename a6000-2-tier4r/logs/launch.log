@@ -1,0 +1,8 @@
+data_batch_1: OK
+data_batch_2: OK
+data_batch_3: OK
+data_batch_4: OK
+data_batch_5: OK
+test_batch: OK
+12-17 13:37 [tier4r] start at afbc7ef on instance-5yziflq2; NVIDIA RTX A6000; dirty: 0
+12-17_13:37 [stageA/gpugate10] start at afbc7ef, 610 min budget
