@@ -5,3 +5,4 @@
 12-17 22:01 [tier4r] train pcenc s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.737, "cka_v0": 1.0}
 TIER4R READING {"r_feat:pcenc-bpfpc": "INCOMPLETE", "r_feat:pc-bpfpc": "INCOMPLETE", "r_feat:pc-pcenc": "INCOMPLETE"}
 12-17 22:01 [tier4r] summary after phase 1 seed 0 written
+12-17 22:54 [tier4r] train bpfpc s1 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7321, "cka_v0": 1.0}
