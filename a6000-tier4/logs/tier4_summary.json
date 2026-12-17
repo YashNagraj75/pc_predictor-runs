@@ -1,0 +1,79 @@
+{
+ "v0_target": {
+  "knn": 0.671,
+  "knn_centred": 0.6691,
+  "linear": 0.7215,
+  "eff_rank": 42.512229919433594,
+  "min_over_median_std": 0.5961434841156006,
+  "finite": true
+ },
+ "v0_context": {
+  "knn": 0.6719,
+  "knn_centred": 0.6718,
+  "linear": 0.7196,
+  "eff_rank": 42.229339599609375,
+  "min_over_median_std": 0.5957521796226501,
+  "finite": true
+ },
+ "runs": {
+  "bp_s0": {
+   "status": "done",
+   "steps": 1950,
+   "target_linear": 0.0014999999999999458,
+   "target_knn_centred": 0.0029000000000000137,
+   "context_linear": 0.0039000000000000146,
+   "context_knn_centred": 0.0015000000000000568,
+   "eff_rank_target": 43.26145935058594,
+   "cka_tenc_v0": 0.9922980583447056,
+   "disp_enc_end": 0.01941309038949448,
+   "enc_cos_bp_median": 0.9995577335357666,
+   "clean_nmse_secondary": 0.2001990861186029
+  },
+  "ctrl_s0": {
+   "status": "done",
+   "steps": 1950,
+   "target_linear": -0.0019000000000000128,
+   "target_knn_centred": 0.0028000000000000247,
+   "context_linear": 0.0,
+   "context_knn_centred": 0.0,
+   "eff_rank_target": 42.23548126220703,
+   "cka_tenc_v0": 0.9992671124704098,
+   "disp_enc_end": 0.0,
+   "enc_cos_bp_median": 0.999582052230835,
+   "clean_nmse_secondary": 0.18610162204558417
+  },
+  "bpfpc_s0": {
+   "status": "done",
+   "steps": 1950,
+   "target_linear": -0.0023000000000000798,
+   "target_knn_centred": 0.0,
+   "context_linear": -0.0014000000000000679,
+   "context_knn_centred": -0.0010000000000000009,
+   "eff_rank_target": 43.66541290283203,
+   "cka_tenc_v0": 0.9918282556426419,
+   "disp_enc_end": 0.021873350763300648,
+   "enc_cos_bp_median": 0.9995192885398865,
+   "clean_nmse_secondary": 0.21377357491376897
+  }
+ },
+ "readings": {
+  "target_linear": {
+   "verdict": "uninformative (pre-registered early stop after seed 0)",
+   "decides": true
+  },
+  "target_knn_centred": {
+   "verdict": "uninformative (pre-registered early stop after seed 0)",
+   "decides": false
+  },
+  "context_linear": {
+   "verdict": "uninformative (pre-registered early stop after seed 0)",
+   "decides": false
+  },
+  "context_knn_centred": {
+   "verdict": "uninformative (pre-registered early stop after seed 0)",
+   "decides": false
+  }
+ },
+ "seeds_used": [],
+ "early_stop": true
+}

@@ -6,3 +6,8 @@
 JOB EXIT 0
 12-17 08:38 [tier4] start at 45a476c on instance-apw75jjg; NVIDIA RTX A6000; dirty: 0
 12-17 09:03 [tier4] smoke bp ok: RESULT {"linear_t": 0.673, "linear_c": 0.673, "cka_v0": 0.9999988592896425}
+12-17 09:32 [tier4] smoke pc ok: RESULT {"linear_t": 0.673, "linear_c": 0.673, "cka_v0": 0.9999988584718011}
+12-17 09:32 [tier4] early-stop check: d_bpfpc_s0 -0.0023000000000000798 d_ctrl -0.0019000000000000128 -> stop=1
+12-17 09:32 [tier4] EARLY STOP: BP's own credit does not move the probe beyond the control; no PC run (uninformative)
+12-17 09:32 [tier4] TIER4 DONE fail=0
+JOB EXIT 0
