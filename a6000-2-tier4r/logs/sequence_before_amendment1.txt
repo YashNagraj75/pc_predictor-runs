@@ -1,0 +1,9 @@
+12-17 13:37 [tier4r] start at afbc7ef on instance-5yziflq2; NVIDIA RTX A6000; dirty: 0
+12-17 14:13 [tier4r] gpu gate rc=0
+12-17 14:17 [tier4r] joint gate rc=1 (BP must pass; PC under the recorded deviation)
+12-17 14:40 [tier4r] smoke bpfpc ok: speed 2.67 s/step, 1.4 h per run; RESULT {"linear_t": 0.673, "linear_c": 0.703, "cka_v0": 1.0}
+12-17 15:13 [tier4r] smoke pcenc ok: speed 13.33 s/step, 7.2 h per run; RESULT {"linear_t": 0.673, "linear_c": 0.703, "cka_v0": 1.0}
+12-17 15:47 [tier4r] smoke pc ok: speed 13.67 s/step, 7.4 h per run; RESULT {"linear_t": 0.673, "linear_c": 0.703, "cka_v0": 1.0}
+12-17 15:47 [tier4r] damage check (smoke slices): V0 - damaged context probe = -0.03199999999999992
+12-17 15:47 [tier4r] DAMAGE TOO SMALL (< 0.03): stop; damage 3-4 blocks instead
+12-17 15:47 [tier4r] TIER4R DONE fail=1 (exit rc=8 before the end)
