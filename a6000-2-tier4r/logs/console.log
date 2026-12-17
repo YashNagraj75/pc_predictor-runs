@@ -2,3 +2,5 @@
 12-17 15:48 [tier4r] damage check (amendment 1): feature MSE to V0's context features at the damaged start = 2.564049243927002 (need >= 0.5)
 12-17 16:38 [tier4r] train bpfpc s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7329, "cka_v0": 1.0}
 12-17 16:38 [tier4r] early-stop check (amendment 1): fraction of feature damage repaired by bpfpc_s0 = 0.441744878050867
+12-17 22:01 [tier4r] train pcenc s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.737, "cka_v0": 1.0}
+12-17 22:01 [tier4r] summary after phase 1 seed 0 written
