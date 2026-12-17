@@ -167,3 +167,11 @@ pred_bp saved
 pred_epc saved
 pred_spc_u1 saved
 pred_epc_blk saved
+v0_loss saved
+DONE {"tag": "cpu", "arch": "vit", "backend": "cpu", "xla_flags": "", "ckpt": "/home/ubuntu/pc_predictor/Q1-PhaseA/runs_vit/stageA/bp_d10_lr3e-3_e25_full_s0/predictor.eqx"}
+  [PASS] gpu pred_bp: GPU vs CPU rel 1.83e-06
+  [PASS] gpu pred_epc: GPU vs CPU rel 1.84e-06
+  [PASS] gpu pred_epc_blk: GPU vs CPU rel 2.16e-05
+  [PASS] gpu pred_spc_u1: GPU vs CPU rel 1.54e-06
+  [PASS] gpu v0_loss: GPU vs CPU rel 2.59e-07
+GPU GATE PASS

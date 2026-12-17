@@ -1,1 +1,2 @@
 12-17_05:08 [stageA/gpugate10] start at de73aa9, 610 min budget
+12-17_05:41 [stageA/gpugate10] gpu gate rc=0

@@ -1,0 +1,11 @@
+GATE_JOINT run done gpu
+GATE_JOINT run done cpu
+BP enc vs grad(loss_fn): cos 1.0000000 ratio 1.0000000
+BP pred vs grad(loss_fn): cos 1.0000000 ratio 1.0000000
+bp_enc: GPU vs CPU rel 1.53e-06 cos 1.0000000 (bound 0.0001)
+bp_pred: GPU vs CPU rel 1.46e-06 cos 1.0000000 (bound 0.0001)
+ref_enc: GPU vs CPU rel 1.51e-06 cos 1.0000000 (bound 0.0001)
+ref_pred: GPU vs CPU rel 1.46e-06 cos 1.0000000 (bound 0.0001)
+pc_enc: GPU vs CPU rel 1.71e-02 cos 0.9998543 (bound 0.001)
+pc_pred: GPU vs CPU rel 7.70e-02 cos 0.9970546 (bound 0.001)
+GATE_JOINT FAIL ['pc_enc GPU vs CPU 1.7e-02', 'pc_pred GPU vs CPU 7.7e-02']
