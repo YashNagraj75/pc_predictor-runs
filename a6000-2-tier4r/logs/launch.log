@@ -11,3 +11,4 @@ test_batch: OK
 12-17 14:17 [tier4r] joint gate rc=1 (BP must pass; PC under the recorded deviation)
 joint gate (BP exact, PC sane) PASS {'bp_enc': (1.59e-06, 1.0), 'bp_pred': (1.49e-06, 1.0), 'ref_enc': (1.56e-06, 1.0), 'ref_pred': (1.49e-06, 1.0), 'pc_enc': (0.0103, 0.9999494), 'pc_pred': (0.0891, 0.9960658)}
 12-17 14:40 [tier4r] smoke bpfpc ok: speed 2.67 s/step, 1.4 h per run; RESULT {"linear_t": 0.673, "linear_c": 0.703, "cka_v0": 1.0}
+12-17 15:13 [tier4r] smoke pcenc ok: speed 13.33 s/step, 7.2 h per run; RESULT {"linear_t": 0.673, "linear_c": 0.703, "cka_v0": 1.0}
