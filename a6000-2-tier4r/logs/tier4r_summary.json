@@ -123,6 +123,37 @@
     36.96749496459961,
     39.71430587768555
    ]
+  },
+  "pc_s0": {
+   "status": "done",
+   "steps": 1950,
+   "r_linear": -0.009699999999999931,
+   "r_knn_centred": 0.0028999999999999027,
+   "r_feat": 0.8820496797561646,
+   "frac_feat_repaired": 0.34400652867542053,
+   "neg_pred_nmse": -0.22515109811244877,
+   "pred_nmse_intact_ctx": 0.3989321706640087,
+   "frac_repaired_linear": -9699999.999999931,
+   "start_linear": 0.7414,
+   "end_linear": 0.7317,
+   "v0_linear": 0.7196,
+   "feat_mse_ctx_v0": [
+    2.564049243927002,
+    1.6819995641708374
+   ],
+   "cka_ctx_v0_end": 0.8904751970865642,
+   "disp_enc_end": 0.126855516589482,
+   "disp_pred_end": 0.30431869448667187,
+   "align_start": {
+    "ctx_cos_bp": 0.9651945978403091,
+    "enc_cos_bp": 0.9942830502986908,
+    "enc_ratio_bp": 1.0761907398700714
+   },
+   "enc_cos_bp_median": 0.9984294176101685,
+   "eff_rank_ctx": [
+    37.08382034301758,
+    37.957801818847656
+   ]
   }
  },
  "early_stop": false,
@@ -158,13 +189,17 @@
   },
   "r_feat:pc-bpfpc": {
    "compare": "pc - bpfpc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
   "r_feat:pc-pcenc": {
    "compare": "pc - pcenc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
@@ -199,13 +234,17 @@
   },
   "neg_pred_nmse:pc-bpfpc": {
    "compare": "pc - bpfpc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
   "neg_pred_nmse:pc-pcenc": {
    "compare": "pc - pcenc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
@@ -240,13 +279,17 @@
   },
   "r_linear:pc-bpfpc": {
    "compare": "pc - bpfpc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
   "r_linear:pc-pcenc": {
    "compare": "pc - pcenc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
@@ -281,13 +324,17 @@
   },
   "r_knn_centred:pc-bpfpc": {
    "compare": "pc - bpfpc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   },
   "r_knn_centred:pc-pcenc": {
    "compare": "pc - pcenc",
-   "seeds": [],
+   "seeds": [
+    0
+   ],
    "decides": false,
    "verdict": "INCOMPLETE"
   }
