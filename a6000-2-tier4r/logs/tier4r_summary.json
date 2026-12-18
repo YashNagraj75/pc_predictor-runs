@@ -154,6 +154,37 @@
     37.08382034301758,
     37.957801818847656
    ]
+  },
+  "pc_s1": {
+   "status": "done",
+   "steps": 1950,
+   "r_linear": -0.005800000000000027,
+   "r_knn_centred": -0.007400000000000073,
+   "r_feat": -1.3705086708068848,
+   "frac_feat_repaired": -0.535611608090849,
+   "neg_pred_nmse": -0.3859870186671029,
+   "pred_nmse_intact_ctx": 0.934675117558451,
+   "frac_repaired_linear": -5800000.000000027,
+   "start_linear": 0.7375,
+   "end_linear": 0.7317,
+   "v0_linear": 0.7196,
+   "feat_mse_ctx_v0": [
+    2.5587732791900635,
+    3.9292819499969482
+   ],
+   "cka_ctx_v0_end": 0.8714278309156755,
+   "disp_enc_end": 0.1155096510063183,
+   "disp_pred_end": 0.26592381302306095,
+   "align_start": {
+    "ctx_cos_bp": 0.5337683372199535,
+    "enc_cos_bp": 0.550273422151804,
+    "enc_ratio_bp": 1.5832038223743439
+   },
+   "enc_cos_bp_median": 0.985529899597168,
+   "eff_rank_ctx": [
+    36.96749496459961,
+    32.276939392089844
+   ]
   }
  },
  "early_stop": false,
@@ -190,18 +221,60 @@
   "r_feat:pc-bpfpc": {
    "compare": "pc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     0.8820496797561646,
+     -1.3705086708068848
+    ],
+    "bpfpc": [
+     1.1326556205749512,
+     1.2239038944244385
+    ]
+   },
+   "mean": {
+    "pc": -0.2442294955253601,
+    "bpfpc": 1.1782797574996948
+   },
+   "tol": 2.2525583505630493,
+   "delta_per_seed": [
+    -0.2506059408187866,
+    -2.5944125652313232
+   ],
+   "mean_delta": -1.422509253025055,
+   "verdict": "uninformative: BP's own repair is within tol"
   },
   "r_feat:pc-pcenc": {
    "compare": "pc - pcenc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     0.8820496797561646,
+     -1.3705086708068848
+    ],
+    "pcenc": [
+     -5.414243221282959,
+     -3.5309503078460693
+    ]
+   },
+   "mean": {
+    "pc": -0.2442294955253601,
+    "pcenc": -4.472596764564514
+   },
+   "tol": 2.2525583505630493,
+   "delta_per_seed": [
+    6.2962929010391235,
+    2.1604416370391846
+   ],
+   "mean_delta": 4.228367269039154,
+   "verdict": "pc repairs the encoder more than pcenc"
   },
   "neg_pred_nmse:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
@@ -235,18 +308,60 @@
   "neg_pred_nmse:pc-bpfpc": {
    "compare": "pc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     -0.22515109811244877,
+     -0.3859870186671029
+    ],
+    "bpfpc": [
+     -0.21759449067560013,
+     -0.27281778192146555
+    ]
+   },
+   "mean": {
+    "pc": -0.3055690583897758,
+    "bpfpc": -0.24520613629853283
+   },
+   "tol": 0.16083592055465412,
+   "delta_per_seed": [
+    -0.0075566074368486336,
+    -0.11316923674563734
+   ],
+   "mean_delta": -0.060362922091242985,
+   "verdict": "no difference larger than tol between pc and bpfpc was detected"
   },
   "neg_pred_nmse:pc-pcenc": {
    "compare": "pc - pcenc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     -0.22515109811244877,
+     -0.3859870186671029
+    ],
+    "pcenc": [
+     -0.22391408930690632,
+     -0.28878561925077656
+    ]
+   },
+   "mean": {
+    "pc": -0.3055690583897758,
+    "pcenc": -0.25634985427884144
+   },
+   "tol": 0.16083592055465412,
+   "delta_per_seed": [
+    -0.00123700880554245,
+    -0.09720139941632633
+   ],
+   "mean_delta": -0.04921920411093439,
+   "verdict": "no difference larger than tol between pc and pcenc was detected"
   },
   "r_linear:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
@@ -280,18 +395,60 @@
   "r_linear:pc-bpfpc": {
    "compare": "pc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     -0.009699999999999931,
+     -0.005800000000000027
+    ],
+    "bpfpc": [
+     -0.008499999999999952,
+     -0.005400000000000071
+    ]
+   },
+   "mean": {
+    "pc": -0.007749999999999979,
+    "bpfpc": -0.006950000000000012
+   },
+   "tol": 0.01,
+   "delta_per_seed": [
+    -0.0011999999999999789,
+    -0.00039999999999995595
+   ],
+   "mean_delta": -0.0007999999999999674,
+   "verdict": "uninformative: BP's own repair is within tol"
   },
   "r_linear:pc-pcenc": {
    "compare": "pc - pcenc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     -0.009699999999999931,
+     -0.005800000000000027
+    ],
+    "pcenc": [
+     -0.0043999999999999595,
+     -0.0025000000000000577
+    ]
+   },
+   "mean": {
+    "pc": -0.007749999999999979,
+    "pcenc": -0.0034500000000000086
+   },
+   "tol": 0.01,
+   "delta_per_seed": [
+    -0.005299999999999971,
+    -0.0032999999999999696
+   ],
+   "mean_delta": -0.0042999999999999705,
+   "verdict": "no difference larger than tol between pc and pcenc was detected"
   },
   "r_knn_centred:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
@@ -325,18 +482,60 @@
   "r_knn_centred:pc-bpfpc": {
    "compare": "pc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     0.0028999999999999027,
+     -0.007400000000000073
+    ],
+    "bpfpc": [
+     0.006000000000000005,
+     -0.0041999999999999815
+    ]
+   },
+   "mean": {
+    "pc": -0.0022500000000000853,
+    "bpfpc": 0.0009000000000000119
+   },
+   "tol": 0.010299999999999976,
+   "delta_per_seed": [
+    -0.0031000000000001027,
+    -0.0032000000000000917
+   ],
+   "mean_delta": -0.003150000000000097,
+   "verdict": "uninformative: BP's own repair is within tol"
   },
   "r_knn_centred:pc-pcenc": {
    "compare": "pc - pcenc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pc": [
+     0.0028999999999999027,
+     -0.007400000000000073
+    ],
+    "pcenc": [
+     0.008599999999999941,
+     -0.0020999999999999908
+    ]
+   },
+   "mean": {
+    "pc": -0.0022500000000000853,
+    "pcenc": 0.003249999999999975
+   },
+   "tol": 0.010699999999999932,
+   "delta_per_seed": [
+    -0.005700000000000038,
+    -0.005300000000000082
+   ],
+   "mean_delta": -0.00550000000000006,
+   "verdict": "no difference larger than tol between pc and pcenc was detected"
   }
  }
 }

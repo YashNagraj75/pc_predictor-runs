@@ -10,3 +10,7 @@
 12-18 03:46 [tier4r] early-stop check (amendment 1): fraction of feature damage repaired by bpfpc_s0 = 0.441744878050867
 12-18 08:40 [tier4r] train pc s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7317, "cka_v0": 1.0}
 12-18 08:40 [tier4r] summary after phase 2 seed 0 written
+12-18 13:26 [tier4r] train pc s1 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7317, "cka_v0": 1.0}
+12-18 13:26 [tier4r] summary after phase 2 seed 1 written
+12-18 13:26 [tier4r] TIER4R DONE fail=0
+JOB EXIT 0
