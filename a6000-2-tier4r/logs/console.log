@@ -5,3 +5,6 @@
 12-17 22:01 [tier4r] train pcenc s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.737, "cka_v0": 1.0}
 12-17 22:01 [tier4r] summary after phase 1 seed 0 written
 12-17 22:54 [tier4r] train bpfpc s1 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7321, "cka_v0": 1.0}
+12-18 03:46 [tier4r] train pcenc s1 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.735, "cka_v0": 1.0}
+12-18 03:46 [tier4r] summary after phase 1 seed 1 written
+12-18 03:46 [tier4r] early-stop check (amendment 1): fraction of feature damage repaired by bpfpc_s0 = 0.441744878050867

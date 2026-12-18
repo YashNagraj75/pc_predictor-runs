@@ -31,6 +31,37 @@
     38.77549743652344
    ]
   },
+  "bpfpc_s1": {
+   "status": "done",
+   "steps": 1950,
+   "r_linear": -0.005400000000000071,
+   "r_knn_centred": -0.0041999999999999815,
+   "r_feat": 1.2239038944244385,
+   "frac_feat_repaired": 0.4783166622764814,
+   "neg_pred_nmse": -0.27281778192146555,
+   "pred_nmse_intact_ctx": 0.36257929467071565,
+   "frac_repaired_linear": -5400000.000000071,
+   "start_linear": 0.7375,
+   "end_linear": 0.7321,
+   "v0_linear": 0.7196,
+   "feat_mse_ctx_v0": [
+    2.5587732791900635,
+    1.334869384765625
+   ],
+   "cka_ctx_v0_end": 0.9037891896335524,
+   "disp_enc_end": 0.13962764643200629,
+   "disp_pred_end": 0.23485652404210933,
+   "align_start": {
+    "ctx_cos_bp": 0.5252191498875618,
+    "enc_cos_bp": 0.5989100560545921,
+    "enc_ratio_bp": 1.9435037970542908
+   },
+   "enc_cos_bp_median": 0.9958645105361938,
+   "eff_rank_ctx": [
+    36.96751022338867,
+    35.842403411865234
+   ]
+  },
   "pcenc_s0": {
    "status": "done",
    "steps": 1950,
@@ -61,6 +92,37 @@
     37.08382034301758,
     44.8336181640625
    ]
+  },
+  "pcenc_s1": {
+   "status": "done",
+   "steps": 1950,
+   "r_linear": -0.0025000000000000577,
+   "r_knn_centred": -0.0020999999999999908,
+   "r_feat": -3.5309503078460693,
+   "frac_feat_repaired": -1.3799387138213872,
+   "neg_pred_nmse": -0.28878561925077656,
+   "pred_nmse_intact_ctx": 0.9752444261610658,
+   "frac_repaired_linear": -2500000.0000000577,
+   "start_linear": 0.7375,
+   "end_linear": 0.735,
+   "v0_linear": 0.7196,
+   "feat_mse_ctx_v0": [
+    2.5587732791900635,
+    6.089723587036133
+   ],
+   "cka_ctx_v0_end": 0.8444011188765259,
+   "disp_enc_end": 0.1359353629004571,
+   "disp_pred_end": 0.22002419668414303,
+   "align_start": {
+    "ctx_cos_bp": 0.718311533331871,
+    "enc_cos_bp": 0.7817878276109695,
+    "enc_ratio_bp": 1.0684139132499695
+   },
+   "enc_cos_bp_median": 0.9833458065986633,
+   "eff_rank_ctx": [
+    36.96749496459961,
+    39.71430587768555
+   ]
   }
  },
  "early_stop": false,
@@ -68,10 +130,31 @@
   "r_feat:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": true,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pcenc": [
+     -5.414243221282959,
+     -3.5309503078460693
+    ],
+    "bpfpc": [
+     1.1326556205749512,
+     1.2239038944244385
+    ]
+   },
+   "mean": {
+    "pcenc": -4.472596764564514,
+    "bpfpc": 1.1782797574996948
+   },
+   "tol": 1.8832929134368896,
+   "delta_per_seed": [
+    -6.54689884185791,
+    -4.754854202270508
+   ],
+   "mean_delta": -5.650876522064209,
+   "verdict": "uninformative: BP's own repair is within tol"
   },
   "r_feat:pc-bpfpc": {
    "compare": "pc - bpfpc",
@@ -88,10 +171,31 @@
   "neg_pred_nmse:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pcenc": [
+     -0.22391408930690632,
+     -0.28878561925077656
+    ],
+    "bpfpc": [
+     -0.21759449067560013,
+     -0.27281778192146555
+    ]
+   },
+   "mean": {
+    "pcenc": -0.25634985427884144,
+    "bpfpc": -0.24520613629853283
+   },
+   "tol": 0.06487152994387024,
+   "delta_per_seed": [
+    -0.006319598631306184,
+    -0.015967837329311008
+   ],
+   "mean_delta": -0.011143717980308596,
+   "verdict": "no difference larger than tol between pcenc and bpfpc was detected"
   },
   "neg_pred_nmse:pc-bpfpc": {
    "compare": "pc - bpfpc",
@@ -108,10 +212,31 @@
   "r_linear:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pcenc": [
+     -0.0043999999999999595,
+     -0.0025000000000000577
+    ],
+    "bpfpc": [
+     -0.008499999999999952,
+     -0.005400000000000071
+    ]
+   },
+   "mean": {
+    "pcenc": -0.0034500000000000086,
+    "bpfpc": -0.006950000000000012
+   },
+   "tol": 0.01,
+   "delta_per_seed": [
+    0.0040999999999999925,
+    0.0029000000000000137
+   ],
+   "mean_delta": 0.003500000000000003,
+   "verdict": "uninformative: BP's own repair is within tol"
   },
   "r_linear:pc-bpfpc": {
    "compare": "pc - bpfpc",
@@ -128,10 +253,31 @@
   "r_knn_centred:pcenc-bpfpc": {
    "compare": "pcenc - bpfpc",
    "seeds": [
-    0
+    0,
+    1
    ],
    "decides": false,
-   "verdict": "INCOMPLETE"
+   "r": {
+    "pcenc": [
+     0.008599999999999941,
+     -0.0020999999999999908
+    ],
+    "bpfpc": [
+     0.006000000000000005,
+     -0.0041999999999999815
+    ]
+   },
+   "mean": {
+    "pcenc": 0.003249999999999975,
+    "bpfpc": 0.0009000000000000119
+   },
+   "tol": 0.010699999999999932,
+   "delta_per_seed": [
+    0.0025999999999999357,
+    0.0020999999999999908
+   ],
+   "mean_delta": 0.0023499999999999632,
+   "verdict": "uninformative: BP's own repair is within tol"
   },
   "r_knn_centred:pc-bpfpc": {
    "compare": "pc - bpfpc",
