@@ -1,0 +1,13 @@
+E1218 13:32:19.695780  193247 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_enc_credit for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1218 13:32:37.521222  193182 slow_operation_alarm.cc:140] The operation took 2m17.825590603s
+
+********************************
+[Compiling module jit_enc_credit for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+{"step": 1, "loss": 0.43286001682281494, "ema": 1.0, "feat_std": 0.5014054179191589, "eff_rank": 40.25843048095703, "cka_tenc_v0": 1.0, "cka_ctx_v0": 0.8123252599907527, "eff_rank_ctx": 37.234779357910156, "disp_enc": 0.0, "disp_tenc": 0.0, "disp_pred": 0.0, "gain_med": 158318.5625, "gain_max": 128051016.0, "rho_used_med": 0.0, "ctx_cos_bp": -0.4384399950504303, "enc_cos_bp": -0.5154802799224854, "enc_ratio_bp": 0.19967533648014069, "sec": 214, "peak_gib": 3.74}
+{"step": 200, "loss": 0.16489693522453308, "ema": 1.0, "feat_std": 0.5014054179191589, "eff_rank": 40.25843048095703, "cka_tenc_v0": 1.0, "cka_ctx_v0": 0.8514978967685121, "eff_rank_ctx": 36.07796096801758, "disp_enc": 0.042042800283108354, "disp_tenc": 0.0, "disp_pred": 0.07498830990329562, "gain_med": 7957.8642578125, "gain_max": 14139.51171875, "rho_used_med": 0.0, "ctx_cos_bp": 0.932564914226532, "enc_cos_bp": 0.9606131315231323, "enc_ratio_bp": 1.0995509624481201, "sec": 393, "peak_gib": 3.81}
+{"step": 400, "loss": 0.11263831704854965, "ema": 1.0, "feat_std": 0.5014054179191589, "eff_rank": 40.25843048095703, "cka_tenc_v0": 1.0, "cka_ctx_v0": 0.8621942971993949, "eff_rank_ctx": 37.38850021362305, "disp_enc": 0.087940099257738, "disp_tenc": 0.0, "disp_pred": 0.14265679465538197, "gain_med": 4302.3896484375, "gain_max": 8685.685546875, "rho_used_med": 0.0, "ctx_cos_bp": 0.9904492497444153, "enc_cos_bp": 0.9874607920646667, "enc_ratio_bp": 1.0083739757537842, "sec": 571, "peak_gib": 3.81}
+{"step": 600, "loss": 0.1243564561009407, "ema": 1.0, "feat_std": 0.5014054179191589, "eff_rank": 40.25843048095703, "cka_tenc_v0": 1.0, "cka_ctx_v0": 0.8699976690272653, "eff_rank_ctx": 38.222999572753906, "disp_enc": 0.10539360466820073, "disp_tenc": 0.0, "disp_pred": 0.18070571369799096, "gain_med": 4265.50146484375, "gain_max": 8515.763671875, "rho_used_med": 0.0, "ctx_cos_bp": 0.9937586784362793, "enc_cos_bp": 0.9942123889923096, "enc_ratio_bp": 1.0203235149383545, "sec": 750, "peak_gib": 3.81}
