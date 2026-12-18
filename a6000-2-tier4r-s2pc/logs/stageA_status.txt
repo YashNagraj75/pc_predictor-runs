@@ -1,0 +1,2 @@
+12-17_13:37 [stageA/gpugate10] start at afbc7ef, 610 min budget
+12-17_14:13 [stageA/gpugate10] gpu gate rc=0

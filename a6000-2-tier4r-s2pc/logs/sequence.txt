@@ -1,0 +1,4 @@
+12-18 19:28 [tier4r] start at 4521c11 on instance-5yziflq2; NVIDIA RTX A6000; dirty: 0
+12-18 19:28 [tier4r] damage check (amendment 1): feature MSE to V0's context features at the damaged start = 2.564049243927002 (need >= 0.5)
+TIER4R READING {"r_feat:pcenc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-pcenc": "pc repairs the encoder more than pcenc"}
+12-18 19:28 [tier4r] summary after phase 1 seed 2 written
