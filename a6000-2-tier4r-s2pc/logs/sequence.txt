@@ -2,3 +2,8 @@
 12-18 19:28 [tier4r] damage check (amendment 1): feature MSE to V0's context features at the damaged start = 2.564049243927002 (need >= 0.5)
 TIER4R READING {"r_feat:pcenc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-pcenc": "pc repairs the encoder more than pcenc"}
 12-18 19:28 [tier4r] summary after phase 1 seed 2 written
+12-19 00:18 [tier4r] train pc s2 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7373, "cka_v0": 1.0}
+TIER4R READING {"r_feat:pcenc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-pcenc": "pc repairs the encoder more than pcenc"}
+12-19 00:18 [tier4r] summary after phase 2 seed 2 written
+TIER4R READING {"r_feat:pcenc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-bpfpc": "uninformative: BP's own repair is within tol", "r_feat:pc-pcenc": "pc repairs the encoder more than pcenc"}
+12-19 00:18 [tier4r] TIER4R DONE fail=0
