@@ -1,0 +1,53 @@
+{
+ "log": [
+  {
+   "step": 1,
+   "loss": 0.5085882544517517,
+   "rho": 1.0,
+   "sec": 44,
+   "peak_gib": 1.68
+  },
+  {
+   "step": 200,
+   "loss": 0.19816181063652039,
+   "rho": 1.0,
+   "sec": 193,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 400,
+   "loss": 0.16061708331108093,
+   "rho": 1.0,
+   "sec": 315,
+   "peak_gib": 1.7
+  }
+ ],
+ "cfg": {
+  "arm": "bp",
+  "depth": 20,
+  "lr": 0.01,
+  "epochs": 25,
+  "split": "full",
+  "seed": 1,
+  "T": 20,
+  "gn_iters": 12,
+  "hv_iters": 8,
+  "chunk": 32,
+  "batch": 256,
+  "wd": 0.04,
+  "clip": 1.0,
+  "warmup_epochs": 1,
+  "max_steps": 0,
+  "deadline_min": 0.0,
+  "stop_cos": 0.0,
+  "stop_window": 1000,
+  "fixed_rho": 0.0,
+  "arch": "resnet",
+  "epoch_ckpts": 0,
+  "log_gain": 0,
+  "early_every": 0,
+  "sched_steps": 0,
+  "pert_file": ""
+ },
+ "commit": "750a601a6dd4bbd51191881fd54de9ba4042a727"
+}
