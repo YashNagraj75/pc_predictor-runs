@@ -1,0 +1,304 @@
+{
+ "cfg": {
+  "arm": "bp",
+  "depth": 20,
+  "lr": 0.001,
+  "epochs": 25,
+  "split": "full",
+  "seed": 0,
+  "T": 20,
+  "gn_iters": 12,
+  "hv_iters": 8,
+  "chunk": 32,
+  "batch": 256,
+  "wd": 0.04,
+  "clip": 1.0,
+  "warmup_epochs": 1,
+  "max_steps": 0,
+  "deadline_min": 1257.0,
+  "arch": "resnet"
+ },
+ "commit": "7b45d6a5f7ea1bb67032a11c4af03ab7ab61dcbc",
+ "v0_commit": "8ee37d967273321e0ff938b06123f53f918dc6aa",
+ "v0_sha256": {
+  "target_encoder": "5c37658debb99f1a69da5c80de849060eab235b2fc5f26f7673c5c4215892066",
+  "context_encoder": "4f8115cb32076c6adbd95cd7bff4b7f8eaee34131c0ab43987e5371f53a40756"
+ },
+ "steps": 4875,
+ "eval_split": "full",
+ "eval": {
+  "clean": {
+   "nmse": 0.2623827549936668,
+   "nmse_cal": 0.2623768270344638,
+   "alpha_star": 0.9971731296268442,
+   "nmse_cal_cleanalpha": 0.2623768270344638,
+   "ratio_to_clean": 1.0
+  },
+  "ctx_drop25": {
+   "nmse": 0.2857737601908444,
+   "nmse_cal": 0.28577364541494255,
+   "alpha_star": 0.9995992870712956,
+   "nmse_cal_cleanalpha": 0.28577785289394786,
+   "ratio_to_clean": 1.0891484091541845
+  },
+  "ctx_drop50": {
+   "nmse": 0.327942290715606,
+   "nmse_cal": 0.3279377978251558,
+   "alpha_star": 0.9974210868026745,
+   "nmse_cal_cleanalpha": 0.3279378393593455,
+   "ratio_to_clean": 1.249862212642449
+  },
+  "square": {
+   "nmse": 0.5225468571440747,
+   "nmse_cal": 0.5014831224874771,
+   "alpha_star": 0.8294935644612613,
+   "nmse_cal_cleanalpha": 0.5218542047424093,
+   "ratio_to_clean": 1.9915442124109395
+  },
+  "noise": {
+   "nmse": 1.0327371600842739,
+   "nmse_cal": 0.8145905458843384,
+   "alpha_star": 0.47968609616527835,
+   "nmse_cal_cleanalpha": 1.030373214000199,
+   "ratio_to_clean": 3.9359948031234038
+  },
+  "knn_pred": {
+   "knn": 0.5425,
+   "knn_centred": 0.546
+  },
+  "knn_target_ceiling": {
+   "knn": 0.594,
+   "knn_centred": 0.5895
+  }
+ },
+ "floor_untrained": {
+  "clean": {
+   "nmse": 1.0361292045934338,
+   "nmse_cal": 0.9999963327736665,
+   "alpha_star": -0.01017688918527224,
+   "nmse_cal_cleanalpha": 0.9999963327736665,
+   "ratio_to_clean": 1.0
+  },
+  "ctx_drop25": {
+   "nmse": 1.047987357130666,
+   "nmse_cal": 0.9999614939069098,
+   "alpha_star": -0.02914083205165935,
+   "nmse_cal_cleanalpha": 0.9999778012360545,
+   "ratio_to_clean": 1.0114446658627725
+  },
+  "ctx_drop50": {
+   "nmse": 1.0663086942814768,
+   "nmse_cal": 0.9999065109302983,
+   "alpha_star": -0.03898509125151682,
+   "nmse_cal_cleanalpha": 0.9999575609644766,
+   "ratio_to_clean": 1.0291271489639027
+  },
+  "square": {
+   "nmse": 1.0369593353110265,
+   "nmse_cal": 0.9999937131051526,
+   "alpha_star": -0.013213567406439778,
+   "nmse_cal_cleanalpha": 0.9999940451475775,
+   "ratio_to_clean": 1.000801184556822
+  },
+  "noise": {
+   "nmse": 1.0353002529922617,
+   "nmse_cal": 0.9999997991568882,
+   "alpha_star": -0.0023909774236336046,
+   "nmse_cal_cleanalpha": 1.0000019288888378,
+   "ratio_to_clean": 0.9991999534445153
+  },
+  "knn_pred": {
+   "knn": 0.171,
+   "knn_centred": 0.175
+  },
+  "knn_target_ceiling": {
+   "knn": 0.594,
+   "knn_centred": 0.5895
+  }
+ },
+ "eval_note": "eval images un-augmented; targets from clean images; per-image sums in per_image.npz (err, Y2, PY, P2) for paired bootstrap",
+ "log": [
+  {
+   "step": 1,
+   "loss": 0.5200559496879578,
+   "rho": 1.0,
+   "sec": 28,
+   "peak_gib": 1.68
+  },
+  {
+   "step": 200,
+   "loss": 0.2422073930501938,
+   "rho": 1.0,
+   "sec": 141,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 400,
+   "loss": 0.19021350145339966,
+   "rho": 1.0,
+   "sec": 253,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 600,
+   "loss": 0.16990233957767487,
+   "rho": 1.0,
+   "sec": 364,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 800,
+   "loss": 0.1379813402891159,
+   "rho": 1.0,
+   "sec": 476,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 1000,
+   "loss": 0.150241881608963,
+   "rho": 1.0,
+   "sec": 588,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 1200,
+   "loss": 0.14829039573669434,
+   "rho": 1.0,
+   "sec": 700,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 1400,
+   "loss": 0.12370800971984863,
+   "rho": 1.0,
+   "sec": 812,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 1600,
+   "loss": 0.16195422410964966,
+   "rho": 1.0,
+   "sec": 924,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 1800,
+   "loss": 0.1415175050497055,
+   "rho": 1.0,
+   "sec": 1036,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 2000,
+   "loss": 0.11610258370637894,
+   "rho": 1.0,
+   "sec": 1148,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 2200,
+   "loss": 0.11418794840574265,
+   "rho": 1.0,
+   "sec": 1260,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 2400,
+   "loss": 0.13355976343154907,
+   "rho": 1.0,
+   "sec": 1372,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 2600,
+   "loss": 0.13328607380390167,
+   "rho": 1.0,
+   "sec": 1484,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 2800,
+   "loss": 0.1575041562318802,
+   "rho": 1.0,
+   "sec": 1597,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 3000,
+   "loss": 0.1272021234035492,
+   "rho": 1.0,
+   "sec": 1708,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 3200,
+   "loss": 0.12829887866973877,
+   "rho": 1.0,
+   "sec": 1820,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 3400,
+   "loss": 0.1274574100971222,
+   "rho": 1.0,
+   "sec": 1933,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 3600,
+   "loss": 0.12864108383655548,
+   "rho": 1.0,
+   "sec": 2045,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 3800,
+   "loss": 0.12860794365406036,
+   "rho": 1.0,
+   "sec": 2157,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 4000,
+   "loss": 0.10546077787876129,
+   "rho": 1.0,
+   "sec": 2268,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 4200,
+   "loss": 0.1308567225933075,
+   "rho": 1.0,
+   "sec": 2380,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 4400,
+   "loss": 0.12853287160396576,
+   "rho": 1.0,
+   "sec": 2492,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 4600,
+   "loss": 0.12936367094516754,
+   "rho": 1.0,
+   "sec": 2604,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 4800,
+   "loss": 0.12516117095947266,
+   "rho": 1.0,
+   "sec": 2716,
+   "peak_gib": 1.7
+  },
+  {
+   "step": 4875,
+   "loss": 0.13076680898666382,
+   "rho": 1.0,
+   "sec": 2758,
+   "peak_gib": 1.7
+  }
+ ]
+}
