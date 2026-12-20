@@ -1,0 +1,25 @@
+{
+ "probe_context_start": {
+  "knn": 0.604,
+  "knn_centred": 0.589,
+  "linear": 0.704,
+  "eff_rank": 37.97505569458008,
+  "min_over_median_std": 0.6909779906272888,
+  "finite": true
+ },
+ "probe_context_v0": {
+  "knn": 0.605,
+  "knn_centred": 0.595,
+  "linear": 0.672,
+  "eff_rank": 41.058494567871094,
+  "min_over_median_std": 0.5826129913330078,
+  "finite": true
+ },
+ "feat_mse_ctx_v0_start": 2.564049243927002,
+ "align_start": {
+  "ctx_cos_bp": 0.9830453991889954,
+  "enc_cos_bp": 0.9923930168151855,
+  "enc_ratio_bp": 1.1160118281841278
+ },
+ "smoke_slices": true
+}
