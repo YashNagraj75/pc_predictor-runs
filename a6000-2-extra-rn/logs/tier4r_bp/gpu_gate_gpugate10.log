@@ -75,3 +75,14 @@ This isn't necessarily a bug; constant-folding is inherently a trade-off between
 If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
 pred_bp saved
 pred_epc saved
+E1220 14:18:20.137708   12176 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit__lambda for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1220 14:19:46.616871   12113 slow_operation_alarm.cc:140] The operation took 3m26.480173656s
+
+********************************
+[Compiling module jit__lambda for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+pred_spc_u1 saved
+pred_epc_blk saved
