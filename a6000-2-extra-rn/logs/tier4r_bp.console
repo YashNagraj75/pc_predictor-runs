@@ -1,2 +1,6 @@
 12-20 14:01 [tier4r] start at 750a601 on instance-spgwrn5u; NVIDIA RTX A6000; dirty: 0
 12-20_14:01 [stageA/gpugate10] start at 750a601, 610 min budget
+12-20_14:46 [stageA/gpugate10] gpu gate rc=0
+12-20 14:46 [tier4r] gpu gate rc=0
+12-20 14:51 [tier4r] joint gate rc=1 (BP must pass; PC under the recorded deviation)
+joint gate (BP exact, PC sane) PASS {'bp_enc': (1.59e-06, 1.0), 'bp_pred': (1.49e-06, 1.0), 'ref_enc': (1.56e-06, 1.0), 'ref_pred': (1.49e-06, 1.0), 'pc_enc': (0.0102, 0.9999495), 'pc_pred': (0.0905, 0.9959123)}

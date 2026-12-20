@@ -1,3 +1,4 @@
 12-20_11:52 [stageA/gpugate20] start at 750a601, 610 min budget
 12-20_14:01 [stageA/gpugate20] gpu gate rc=0
 12-20_14:01 [stageA/gpugate10] start at 750a601, 610 min budget
+12-20_14:46 [stageA/gpugate10] gpu gate rc=0
