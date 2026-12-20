@@ -11,3 +11,5 @@ joint gate (BP exact, PC sane) PASS {'bp_enc': (1.59e-06, 1.0), 'bp_pred': (1.49
 12-20 15:16 [tier4r] summary after phase 1 seed 2 written
 12-20 16:16 [tier4r] train bp s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7377, "cka_v0": 1.0}
 12-20 16:16 [tier4r] summary after phase 2 seed 0 written
+12-20 17:03 [tier4r] train bp s1 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7427, "cka_v0": 1.0}
+12-20 17:03 [tier4r] summary after phase 2 seed 1 written

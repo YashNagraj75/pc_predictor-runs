@@ -1,0 +1,45 @@
+{
+ "log": [
+  {
+   "step": 1,
+   "loss": 0.37710005044937134,
+   "ema": 1.0,
+   "feat_std": 0.5014054179191589,
+   "eff_rank": 40.25843048095703,
+   "cka_tenc_v0": 1.0,
+   "cka_ctx_v0": 0.8123252599907527,
+   "eff_rank_ctx": 37.234779357910156,
+   "disp_enc": 0.0,
+   "disp_tenc": 0.0,
+   "disp_pred": 0.0,
+   "gain_med": 256.01202392578125,
+   "gain_max": 698.3250732421875,
+   "rho_used_med": 0.0,
+   "ctx_cos_bp": 0.9852162003517151,
+   "enc_cos_bp": 0.9896554946899414,
+   "enc_ratio_bp": 1.1506340503692627,
+   "sec": 224,
+   "peak_gib": 3.74
+  }
+ ],
+ "cfg": {
+  "arm": "bp",
+  "seed": 2,
+  "depth": 10,
+  "epochs": 10,
+  "lr_enc": 0.0005,
+  "lr_pred": 0.001,
+  "warmup_epochs": 1,
+  "wd": 0.04,
+  "clip": 1.0,
+  "ema0": 0.996,
+  "T": 20,
+  "gn_iters": 12,
+  "chunk": 32,
+  "batch": 256,
+  "max_steps": 0,
+  "damage_blocks": 2,
+  "freeze_target": 1
+ },
+ "commit": "750a601a6dd4bbd51191881fd54de9ba4042a727"
+}
