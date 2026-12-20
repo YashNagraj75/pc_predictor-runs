@@ -1,0 +1,78 @@
+{
+ "runs": {},
+ "early_stop": false,
+ "readings": {
+  "r_feat:pcenc-bpfpc": {
+   "compare": "pcenc - bpfpc",
+   "seeds": [],
+   "decides": true,
+   "verdict": "INCOMPLETE"
+  },
+  "r_feat:pc-bpfpc": {
+   "compare": "pc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_feat:pc-pcenc": {
+   "compare": "pc - pcenc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "neg_pred_nmse:pcenc-bpfpc": {
+   "compare": "pcenc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "neg_pred_nmse:pc-bpfpc": {
+   "compare": "pc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "neg_pred_nmse:pc-pcenc": {
+   "compare": "pc - pcenc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_linear:pcenc-bpfpc": {
+   "compare": "pcenc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_linear:pc-bpfpc": {
+   "compare": "pc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_linear:pc-pcenc": {
+   "compare": "pc - pcenc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_knn_centred:pcenc-bpfpc": {
+   "compare": "pcenc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_knn_centred:pc-bpfpc": {
+   "compare": "pc - bpfpc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  },
+  "r_knn_centred:pc-pcenc": {
+   "compare": "pc - pcenc",
+   "seeds": [],
+   "decides": false,
+   "verdict": "INCOMPLETE"
+  }
+ }
+}
