@@ -5,3 +5,6 @@
 12-20 18:37 [extra]   clean nmse 0.2493585137864594
 12-20 19:55 [extra] resnet bp lr1e-2 s1 try 1 rc=0
 12-20 19:55 [extra]   clean nmse 0.2492514645027003
+12-20 21:51 [extra] resnet bp lr1e-2 s2 try 1 rc=0
+12-20 21:51 [extra]   clean nmse 0.24961794151158817
+12-20 21:51 [extra] EXTRA DONE fail=0
