@@ -1,3 +1,11 @@
 12-20 14:01 [tier4r] start at 750a601 on instance-spgwrn5u; NVIDIA RTX A6000; dirty: 0
 12-20 14:46 [tier4r] gpu gate rc=0
 12-20 14:51 [tier4r] joint gate rc=1 (BP must pass; PC under the recorded deviation)
+12-20 15:16 [tier4r] smoke bp ok: speed 3.00 s/step, 1.6 h per run; RESULT {"linear_t": 0.673, "linear_c": 0.7, "cka_v0": 1.0}
+12-20 15:16 [tier4r] damage check (amendment 1): feature MSE to V0's context features at the damaged start = 2.564049243927002 (need >= 0.5)
+TIER4R READING {"r_feat:pcenc-bpfpc": "INCOMPLETE", "r_feat:pc-bpfpc": "INCOMPLETE", "r_feat:pc-pcenc": "INCOMPLETE"}
+12-20 15:16 [tier4r] summary after phase 1 seed 0 written
+TIER4R READING {"r_feat:pcenc-bpfpc": "INCOMPLETE", "r_feat:pc-bpfpc": "INCOMPLETE", "r_feat:pc-pcenc": "INCOMPLETE"}
+12-20 15:16 [tier4r] summary after phase 1 seed 1 written
+TIER4R READING {"r_feat:pcenc-bpfpc": "INCOMPLETE", "r_feat:pc-bpfpc": "INCOMPLETE", "r_feat:pc-pcenc": "INCOMPLETE"}
+12-20 15:16 [tier4r] summary after phase 1 seed 2 written
