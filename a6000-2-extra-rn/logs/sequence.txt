@@ -3,3 +3,5 @@
 12-20 17:45 [extra] tier-4 bp arm: rc=1 (summary rc not meaningful for bp only); complete=1; 12-20 16:16 [tier4r] train bp s0 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7377, "cka_v0": 1.0} 12-20 17:03 [tier4r] train bp s1 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7427, "cka_v0": 1.0} 12-20 17:45 [tier4r] train bp s2 try 1 rc=0 RESULT {"linear_t": 0.7215, "linear_c": 0.7364, "cka_v0": 1.0} 
 12-20 18:37 [extra] resnet bp lr1e-2 s0 try 1 rc=0
 12-20 18:37 [extra]   clean nmse 0.2493585137864594
+12-20 19:55 [extra] resnet bp lr1e-2 s1 try 1 rc=0
+12-20 19:55 [extra]   clean nmse 0.2492514645027003
