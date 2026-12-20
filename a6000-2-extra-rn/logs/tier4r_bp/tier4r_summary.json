@@ -1,5 +1,37 @@
 {
- "runs": {},
+ "runs": {
+  "bp_s0": {
+   "status": "done",
+   "steps": 1950,
+   "r_linear": -0.0036999999999999256,
+   "r_knn_centred": 0.0005999999999999339,
+   "r_feat": 0.8348205089569092,
+   "frac_feat_repaired": 0.3255867690272318,
+   "neg_pred_nmse": -0.20493276842938374,
+   "pred_nmse_intact_ctx": 0.272999828000982,
+   "frac_repaired_linear": -3699999.9999999255,
+   "start_linear": 0.7414,
+   "end_linear": 0.7377,
+   "v0_linear": 0.7196,
+   "feat_mse_ctx_v0": [
+    2.564049243927002,
+    1.7292287349700928
+   ],
+   "cka_ctx_v0_end": 0.8733485727313886,
+   "disp_enc_end": 0.10812176850989748,
+   "disp_pred_end": 0.3126345887298289,
+   "align_start": {
+    "ctx_cos_bp": 0.9830452501773834,
+    "enc_cos_bp": 0.9923929870128632,
+    "enc_ratio_bp": 1.1160111129283905
+   },
+   "enc_cos_bp_median": 0.998015820980072,
+   "eff_rank_ctx": [
+    37.08382034301758,
+    37.44914627075195
+   ]
+  }
+ },
  "early_stop": false,
  "readings": {
   "r_feat:pcenc-bpfpc": {
