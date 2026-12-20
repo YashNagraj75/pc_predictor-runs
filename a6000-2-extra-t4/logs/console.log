@@ -1,2 +1,4 @@
 12-20 11:52 [extra] start at 750a601 on instance-spgwrn5u; NVIDIA RTX A6000; dirty: 0
 12-20_11:52 [stageA/gpugate20] start at 750a601, 610 min budget
+12-20_14:01 [stageA/gpugate20] gpu gate rc=0
+12-20 14:01 [extra] resnet gpu gate rc=0 ("ckpt": "/home/ubuntu/pc_predictor/Q1-PhaseA/runs_vit/stageA_rn/bp_d20_lr1e-3_e25_full_s0/predictor.eqx")
