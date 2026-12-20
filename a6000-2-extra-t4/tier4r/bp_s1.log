@@ -1,0 +1,10 @@
+E1220 16:20:54.285447   28165 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_enc_credit for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1220 16:21:08.035415   28102 slow_operation_alarm.cc:140] The operation took 2m13.750116661s
+
+********************************
+[Compiling module jit_enc_credit for GPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+{"step": 1, "loss": 0.38337743282318115, "ema": 1.0, "feat_std": 0.5014053583145142, "eff_rank": 40.25844192504883, "cka_tenc_v0": 1.0, "cka_ctx_v0": 0.8086738866876795, "eff_rank_ctx": 36.96749496459961, "disp_enc": 0.0, "disp_tenc": 0.0, "disp_pred": 0.0, "gain_med": 299.3529052734375, "gain_max": 1424.104248046875, "rho_used_med": 0.0, "ctx_cos_bp": 0.9846687912940979, "enc_cos_bp": 0.9916566014289856, "enc_ratio_bp": 1.1329337358474731, "sec": 258, "peak_gib": 3.74}
