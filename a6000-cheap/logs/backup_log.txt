@@ -1,0 +1,3 @@
+12-22 12:29 start: a6000-cheap -> git@github.com:YashNagraj75/pc_predictor-runs.git
+12-22 12:29 clone failed (deploy key added yet?)
+12-22 12:29 results push FAILED
