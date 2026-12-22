@@ -30,10 +30,22 @@
   "reading": "works on 1 seed(s)"
  },
  "B_T5g4": {
-  "seeds": [],
-  "mean_nmse": null,
-  "knn_centred_mean": null,
+  "seeds": [
+   {
+    "seed": 0,
+    "failed": false,
+    "nmse": 0.21010857132641614,
+    "minus_T20_same_seed": 0.01140857132641615,
+    "knn_centred": 0.5555,
+    "collapse_logs": [],
+    "cos_bp_median": 0.9774690270423889,
+    "cos_bp_min": 0.6412872076034546,
+    "s_per_step": 3.075
+   }
+  ],
+  "mean_nmse": 0.21010857132641614,
+  "knn_centred_mean": 0.5555,
   "knn_flag_low": false,
-  "reading": "no finished run"
+  "reading": "works on 1 seed(s)"
  }
 }
