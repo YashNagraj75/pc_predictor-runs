@@ -1,2 +1,5 @@
 12-22 12:29 [cheap] start at 451951f on instance-oqdpui3z; NVIDIA RTX A6000; md5 4d3962e8
 12-22 13:00 [cheap] gpu gate rc=0
+SMOKE T10 ok, cos [0.9678, 0.9698] sec 296
+SMOKE T5 ok, cos [0.0007, 0.0403] sec 280
+12-22 13:13 [cheap] T10 s0 try 1
