@@ -3,3 +3,8 @@
 SMOKE T10 ok, cos [0.9678, 0.9698] sec 296
 SMOKE T5 ok, cos [0.0007, 0.0403] sec 280
 12-22 13:13 [cheap] T10 s0 try 1
+12-22 19:01 [cheap] T10 s0 rc=0
+12-22 19:01 [cheap]   clean nmse 0.1995
+READING A_T10g4 | works on 1 seed(s) | mean nmse 0.199454638558379 | [(0, 0.199454638558379, 4.185, [])]
+READING B_T5g4 | no finished run | mean nmse None | []
+12-22 19:01 [cheap] T5 s0 try 1
