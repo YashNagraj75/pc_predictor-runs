@@ -3,3 +3,6 @@
 12-23_10:47 [stageA/gpugate10] gpu gate rc=0
 12-23 10:47 [cheap] gpu gate rc=0
 12-23 11:00 [cheap] T5 s1 try 1
+12-23 15:28 [cheap] T5 s1 rc=0
+12-23 15:28 [cheap]   clean nmse 0.2108
+12-23 15:28 [cheap] T10 s1 try 1
