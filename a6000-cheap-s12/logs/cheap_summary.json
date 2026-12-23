@@ -22,12 +22,23 @@
     "cos_bp_median": 0.9973115921020508,
     "cos_bp_min": 0.993082582950592,
     "s_per_step": 4.185
+   },
+   {
+    "seed": 1,
+    "failed": false,
+    "nmse": 0.19956451484717355,
+    "minus_T20_same_seed": -0.024935485152826453,
+    "knn_centred": 0.553,
+    "collapse_logs": [],
+    "cos_bp_median": 0.9973034858703613,
+    "cos_bp_min": 0.9886600375175476,
+    "s_per_step": 4.115
    }
   ],
-  "mean_nmse": 0.199454638558379,
-  "knn_centred_mean": 0.5565,
+  "mean_nmse": 0.19950957670277628,
+  "knn_centred_mean": 0.5547500000000001,
   "knn_flag_low": false,
-  "reading": "works on 1 seed(s)"
+  "reading": "works on 2 seed(s)"
  },
  "B_T5g4": {
   "seeds": [
