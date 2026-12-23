@@ -1,0 +1,8 @@
+/home/ubuntu/cheap_inputs2.tgz: OK
+repo at 3021aaa
+jax 0.11.0 [CudaDevice(id=0)]
+CIFAR-10 verified
+== sequence
+12-23 10:14 [cheap] start at 3021aaa on instance-b9ddklef; NVIDIA RTX A6000; md5 931420b9
+== deploy key (public half; add with write access to pc_predictor-runs)
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEFBWdSJnAOucC248DawaoeiuyQ51ocy4j9EfqltKpTv instance-b9ddklef-cheap
