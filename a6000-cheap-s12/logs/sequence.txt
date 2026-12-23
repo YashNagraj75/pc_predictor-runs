@@ -1,2 +1,5 @@
 12-23 10:14 [cheap] start at 3021aaa on instance-b9ddklef; NVIDIA RTX A6000; md5 931420b9
 12-23 10:47 [cheap] gpu gate rc=0
+SMOKE T10 ok, cos [0.9678, 0.9698] sec 296
+SMOKE T5 ok, cos [0.0007, 0.0403] sec 293
+12-23 11:00 [cheap] T5 s1 try 1
