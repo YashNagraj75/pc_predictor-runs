@@ -63,11 +63,22 @@
     "cos_bp_median": 0.9877880215644836,
     "cos_bp_min": 0.9280044436454773,
     "s_per_step": 3.07
+   },
+   {
+    "seed": 2,
+    "failed": false,
+    "nmse": 0.20461010732202067,
+    "minus_T20_same_seed": -0.008989892677979339,
+    "knn_centred": 0.549,
+    "collapse_logs": [],
+    "cos_bp_median": 0.9795094728469849,
+    "cos_bp_min": 0.8151267766952515,
+    "s_per_step": 3.39
    }
   ],
-  "mean_nmse": 0.21043670861211372,
-  "knn_centred_mean": 0.55225,
+  "mean_nmse": 0.2084945081820827,
+  "knn_centred_mean": 0.5511666666666667,
   "knn_flag_low": false,
-  "reading": "works on 2 seed(s)"
+  "reading": "no worse than the 20-step runs, within their seed spread"
  }
 }
