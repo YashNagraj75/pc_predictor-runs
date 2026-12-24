@@ -18,3 +18,8 @@ READING B_T5g4 | works on 2 seed(s) | mean nmse 0.21043670861211372 | [(0, 0.210
 READING A_T10g4 | works on 2 seed(s) | mean nmse 0.19950957670277628 | [(0, 0.199454638558379, 4.185, []), (1, 0.19956451484717355, 4.115, [])]
 READING B_T5g4 | no worse than the 20-step runs, within their seed spread | mean nmse 0.2084945081820827 | [(0, 0.21010857132641614, 3.075, []), (1, 0.2107648458978113, 3.07, []), (2, 0.20461010732202067, 3.39, [])]
 12-24 01:53 [cheap] T10 s2 try 1
+12-24 08:03 [cheap] T10 s2 rc=0
+12-24 08:03 [cheap]   clean nmse 0.1984
+READING A_T10g4 | no worse than the 20-step runs, within their seed spread | mean nmse 0.19913701177137122 | [(0, 0.199454638558379, 4.185, []), (1, 0.19956451484717355, 4.115, []), (2, 0.1983918819085611, 4.285, [])]
+READING B_T5g4 | no worse than the 20-step runs, within their seed spread | mean nmse 0.2084945081820827 | [(0, 0.21010857132641614, 3.075, []), (1, 0.2107648458978113, 3.07, []), (2, 0.20461010732202067, 3.39, [])]
+12-24 08:03 [cheap] CHEAP DONE fail=0

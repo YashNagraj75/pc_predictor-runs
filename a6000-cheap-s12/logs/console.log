@@ -12,3 +12,6 @@
 12-24 01:53 [cheap] T5 s2 rc=0
 12-24 01:53 [cheap]   clean nmse 0.2046
 12-24 01:53 [cheap] T10 s2 try 1
+12-24 08:03 [cheap] T10 s2 rc=0
+12-24 08:03 [cheap]   clean nmse 0.1984
+12-24 08:03 [cheap] CHEAP DONE fail=0
