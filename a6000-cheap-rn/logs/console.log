@@ -1,0 +1,12 @@
+12-24 05:38 [cheap_rn] start at 8438a6d on instance-b9ddklef; md5 c736b14f
+cp: cannot stat 'runs_vit/stageA/blockrho_decision.json': No such file or directory
+grep: /home/ubuntu/jobs/cheap_rn/gpu_gate_gpugate20.log: No such file or directory
+12-24 05:38 [cheap_rn] gpu gate rc=7 ()
+12-24 05:38 [cheap_rn] CHEAP_RN DONE fail=1 (ended early)
+12-24 05:39 [cheap_rn] start at 8438a6d on instance-b9ddklef; md5 c736b14f
+12-24_05:39 [stageA/gpugate20] start at 8438a6d, 610 min budget
+12-24_07:21 [stageA/gpugate20] gpu gate rc=0
+12-24 07:21 [cheap_rn] gpu gate rc=0 ("ckpt": "/home/ubuntu/pc_predictor/Q1-PhaseA/runs_vit/stageA_rn/bp_d20_lr1e-2_e25_full_s0/predictor.eqx")
+12-24 07:31 [cheap_rn] waiting for the transformer runs
+12-24 08:03 [cheap_rn] 12-24 08:03 [cheap] CHEAP DONE fail=0
+12-24 08:03 [cheap_rn] s0 try 1

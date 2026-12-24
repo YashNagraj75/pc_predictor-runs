@@ -1,0 +1,111 @@
+E1224 06:21:01.481898  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 1s:
+
+  %dot.250 = f32[4096,112]{1,0} dot(%constant.2932, %constant.2933), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=187}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:21:02.484303  124082 slow_operation_alarm.cc:140] The operation took 2.003091038s
+Constant folding an instruction is taking > 1s:
+
+  %dot.250 = f32[4096,112]{1,0} dot(%constant.2932, %constant.2933), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=187}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:21:04.576946  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 2s:
+
+  %scatter-add.5 = f32[64,64,112]{2,1,0} scatter(%broadcast.839, %constant.2931, %constant.2950), update_window_dims={2}, inserted_window_dims={0,1}, scatter_dims_to_operand_dims={0,1}, index_vector_dim=2, to_apply=%region_2.8, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/scatter-add" stack_frame_id=169}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:21:05.042909  124082 slow_operation_alarm.cc:140] The operation took 2.466062416s
+Constant folding an instruction is taking > 2s:
+
+  %scatter-add.5 = f32[64,64,112]{2,1,0} scatter(%broadcast.839, %constant.2931, %constant.2950), update_window_dims={2}, inserted_window_dims={0,1}, scatter_dims_to_operand_dims={0,1}, index_vector_dim=2, to_apply=%region_2.8, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/scatter-add" stack_frame_id=169}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:21:16.034641  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 4s:
+
+  %dot.251 = f32[16384,112]{1,0} dot(%constant.3756, %constant.2978), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=217}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:21:45.993770  124082 slow_operation_alarm.cc:140] The operation took 33.959543296s
+Constant folding an instruction is taking > 4s:
+
+  %dot.251 = f32[16384,112]{1,0} dot(%constant.3756, %constant.2978), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=217}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:21:58.477862  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 8s:
+
+  %dot.252 = f32[16384,112]{1,0} dot(%constant.3857, %constant.2983), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=236}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:22:38.680264  124082 slow_operation_alarm.cc:140] The operation took 48.205477204s
+Constant folding an instruction is taking > 8s:
+
+  %dot.252 = f32[16384,112]{1,0} dot(%constant.3857, %constant.2983), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=236}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:23:00.501635  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 16s:
+
+  %dot.253 = f32[16384,112]{1,0} dot(%constant.3960, %constant.2988), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=217}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:23:17.926157  124082 slow_operation_alarm.cc:140] The operation took 33.4246218s
+Constant folding an instruction is taking > 16s:
+
+  %dot.253 = f32[16384,112]{1,0} dot(%constant.3960, %constant.2988), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=217}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:23:54.129870  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 32s:
+
+  %dot.254 = f32[16384,112]{1,0} dot(%constant.4061, %constant.2993), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=236}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:23:55.790214  124082 slow_operation_alarm.cc:140] The operation took 33.662900935s
+Constant folding an instruction is taking > 32s:
+
+  %dot.254 = f32[16384,112]{1,0} dot(%constant.4061, %constant.2993), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=236}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:30:05.943977  124108 slow_operation_alarm.cc:73] Constant folding an instruction is taking > 1m4s:
+
+  %dot.260 = f32[16384,112]{1,0} dot(%constant.4673, %constant.3023), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=236}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+E1224 06:30:09.343534  124082 slow_operation_alarm.cc:140] The operation took 1m7.401271655s
+Constant folding an instruction is taking > 1m4s:
+
+  %dot.260 = f32[16384,112]{1,0} dot(%constant.4673, %constant.3023), lhs_contracting_dims={1}, rhs_contracting_dims={0}, operand_precision={highest,highest}, metadata={op_name="jit(<lambda>)/while/body/closed_call/jvp(vmap(vmap()))/dot_general" stack_frame_id=236}
+
+This isn't necessarily a bug; constant-folding is inherently a trade-off between compilation time and speed at runtime. XLA has some guards that attempt to keep constant folding from taking too long, but fundamentally you'll always be able to come up with an input program that takes a long time.
+
+If you'd like to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+pred_bp saved
+pred_epc saved
+pred_spc_u1 saved
+pred_epc_blk saved
+v0_loss saved
+DONE {"tag": "cpu", "arch": "resnet", "backend": "cpu", "xla_flags": "", "ckpt": "/home/ubuntu/pc_predictor/Q1-PhaseA/runs_vit/stageA_rn/bp_d20_lr1e-2_e25_full_s0/predictor.eqx"}

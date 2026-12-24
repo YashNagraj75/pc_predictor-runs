@@ -1,0 +1,1 @@
+{"tag": "gpu", "arch": "resnet", "backend": "gpu", "xla_flags": "--xla_gpu_enable_triton_gemm=false", "ckpt": "/home/ubuntu/pc_predictor/Q1-PhaseA/runs_vit/stageA_rn/bp_d20_lr1e-2_e25_full_s0/predictor.eqx"}

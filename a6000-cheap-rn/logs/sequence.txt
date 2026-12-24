@@ -1,0 +1,6 @@
+12-24 05:39 [cheap_rn] start at 8438a6d on instance-b9ddklef; md5 c736b14f
+12-24 07:21 [cheap_rn] gpu gate rc=0 ("ckpt": "/home/ubuntu/pc_predictor/Q1-PhaseA/runs_vit/stageA_rn/bp_d20_lr1e-2_e25_full_s0/predictor.eqx")
+SMOKE ok, cos [0.8966, 0.921] sec 385
+12-24 07:31 [cheap_rn] waiting for the transformer runs
+12-24 08:03 [cheap_rn] 12-24 08:03 [cheap] CHEAP DONE fail=0
+12-24 08:03 [cheap_rn] s0 try 1

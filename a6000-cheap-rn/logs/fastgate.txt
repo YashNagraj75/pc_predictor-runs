@@ -1,0 +1,3 @@
+12-24 06:20 [fastgate] CPU half started
+12-24 06:33 [fastgate] GPU half copied
+12-24 07:34 [fastgate] the job's own gate was faster

@@ -1,0 +1,3 @@
+12-24 05:38 [cheap_rn] start at 8438a6d on instance-b9ddklef; md5 c736b14f
+12-24 05:38 [cheap_rn] gpu gate rc=7 ()
+12-24 05:38 [cheap_rn] CHEAP_RN DONE fail=1 (ended early)
