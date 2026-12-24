@@ -1,0 +1,39 @@
+{
+ "reference": {
+  "nmse": [
+   0.3178,
+   0.3342,
+   0.3436
+  ],
+  "mean": 0.3319,
+  "sd": 0.0131,
+  "bp": 0.2494,
+  "knn_centred": 0.544
+ },
+ "A_T10g4": {
+  "seeds": [
+   {
+    "seed": 0,
+    "failed": false,
+    "nmse": 0.269067802702459,
+    "minus_T20_same_seed": -0.048732197297541024,
+    "knn_centred": 0.5455,
+    "collapse_logs": [],
+    "cos_bp_median": 0.9881274700164795,
+    "cos_bp_min": 0.9757868647575378,
+    "s_per_step": 3.4
+   }
+  ],
+  "mean_nmse": 0.269067802702459,
+  "knn_centred_mean": 0.5455,
+  "knn_flag_low": false,
+  "reading": "works on 1 seed(s)"
+ },
+ "B_T5g4": {
+  "seeds": [],
+  "mean_nmse": null,
+  "knn_centred_mean": null,
+  "knn_flag_low": false,
+  "reading": "no finished run"
+ }
+}

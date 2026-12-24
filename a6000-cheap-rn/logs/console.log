@@ -10,3 +10,6 @@ grep: /home/ubuntu/jobs/cheap_rn/gpu_gate_gpugate20.log: No such file or directo
 12-24 07:31 [cheap_rn] waiting for the transformer runs
 12-24 08:03 [cheap_rn] 12-24 08:03 [cheap] CHEAP DONE fail=0
 12-24 08:03 [cheap_rn] s0 try 1
+12-24 12:40 [cheap_rn] s0 rc=0
+12-24 12:40 [cheap_rn]   clean nmse 0.2691
+12-24 12:40 [cheap_rn] s1 try 1
