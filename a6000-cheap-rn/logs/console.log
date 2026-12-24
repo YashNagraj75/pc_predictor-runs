@@ -13,3 +13,6 @@ grep: /home/ubuntu/jobs/cheap_rn/gpu_gate_gpugate20.log: No such file or directo
 12-24 12:40 [cheap_rn] s0 rc=0
 12-24 12:40 [cheap_rn]   clean nmse 0.2691
 12-24 12:40 [cheap_rn] s1 try 1
+12-24 17:26 [cheap_rn] s1 rc=0
+12-24 17:26 [cheap_rn]   clean nmse 0.3293
+12-24 17:26 [cheap_rn] s2 try 1

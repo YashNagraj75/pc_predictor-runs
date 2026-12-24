@@ -9,3 +9,8 @@ SMOKE ok, cos [0.8966, 0.921] sec 385
 READING A_T10g4 | works on 1 seed(s) | mean nmse 0.269067802702459 | [(0, 0.269067802702459, 3.4, [])]
 READING B_T5g4 | no finished run | mean nmse None | []
 12-24 12:40 [cheap_rn] s1 try 1
+12-24 17:26 [cheap_rn] s1 rc=0
+12-24 17:26 [cheap_rn]   clean nmse 0.3293
+READING A_T10g4 | works on 2 seed(s) | mean nmse 0.29920480697588736 | [(0, 0.269067802702459, 3.4, []), (1, 0.32934181124931566, 3.475, [])]
+READING B_T5g4 | no finished run | mean nmse None | []
+12-24 17:26 [cheap_rn] s2 try 1
